@@ -1,0 +1,13 @@
+{
+  "name": "ores-agent-pilot",
+  "author": "Ores Tech",
+  "description": "Run the business and procurement MCP pilot on Cloudflare Workers. Configure PILOT_KEY as a Worker secret before deployment.",
+  "private": true,
+  "version": "0.11.1",
+  "type": "module",
+  "exports": "./worker.mjs",
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {}
+}
