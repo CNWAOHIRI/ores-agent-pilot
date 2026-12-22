@@ -1,5 +1,13 @@
 # Ores Tech · Agent Pilot
 
+<!-- ores-discovery-v1 -->
+Ores Tech · Filter BBC Business headlines and screen UK procurement notices through MCP
+
+**Access** · MCP with bearer credential · [Agent instructions](SKILL.md) · [Service catalog](catalog.json) · [MCP configuration](server.json) · [Request pilot access](https://github.com/CNWAOHIRI/ores-agent-pilot/issues)
+
+Never post credentials or confidential notices in issues.
+
+
 Run the business and procurement MCP pilot on Cloudflare Workers. Configure PILOT_KEY as a Worker secret before deployment.
 
 ## Local tests
