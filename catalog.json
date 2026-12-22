@@ -1,0 +1,248 @@
+{
+  "publisher": "Ores Tech",
+  "projects": [
+    {
+      "name": "ores-reader",
+      "description": "Ores Tech · Convert HTML into Markdown with links for research agents",
+      "topics": [
+        "ores-tech",
+        "ai-agents",
+        "javascript",
+        "html-to-markdown",
+        "web-reader",
+        "web-scraping"
+      ],
+      "repository": "https://github.com/CNWAOHIRI/ores-reader",
+      "access": "Node.js module",
+      "skill": "https://github.com/CNWAOHIRI/ores-reader/blob/main/SKILL.md"
+    },
+    {
+      "name": "ores-distill",
+      "description": "Ores Tech · Rank and deduplicate text while preserving source line references",
+      "topics": [
+        "ores-tech",
+        "ai-agents",
+        "javascript",
+        "text-processing",
+        "context-compression",
+        "rag"
+      ],
+      "repository": "https://github.com/CNWAOHIRI/ores-distill",
+      "access": "Node.js module",
+      "skill": "https://github.com/CNWAOHIRI/ores-distill/blob/main/SKILL.md"
+    },
+    {
+      "name": "ores-entity",
+      "description": "Ores Tech · Extract company metadata from HTML and JSON-LD",
+      "topics": [
+        "ores-tech",
+        "ai-agents",
+        "javascript",
+        "company-research",
+        "json-ld",
+        "metadata-extraction"
+      ],
+      "repository": "https://github.com/CNWAOHIRI/ores-entity",
+      "access": "Node.js module",
+      "skill": "https://github.com/CNWAOHIRI/ores-entity/blob/main/SKILL.md"
+    },
+    {
+      "name": "ores-parse",
+      "description": "Ores Tech · Extract text from selected PDF pages for document processing",
+      "topics": [
+        "ores-tech",
+        "ai-agents",
+        "javascript",
+        "pdf-extraction",
+        "pdfjs",
+        "document-processing"
+      ],
+      "repository": "https://github.com/CNWAOHIRI/ores-parse",
+      "access": "Node.js module",
+      "skill": "https://github.com/CNWAOHIRI/ores-parse/blob/main/SKILL.md"
+    },
+    {
+      "name": "ores-router",
+      "description": "Ores Tech · Compare LLM costs and select a model under budget and latency constraints",
+      "topics": [
+        "ores-tech",
+        "ai-agents",
+        "javascript",
+        "llm-routing",
+        "model-routing",
+        "cost-optimization"
+      ],
+      "repository": "https://github.com/CNWAOHIRI/ores-router",
+      "access": "Node.js module",
+      "skill": "https://github.com/CNWAOHIRI/ores-router/blob/main/SKILL.md"
+    },
+    {
+      "name": "ores-guard",
+      "description": "Ores Tech · Check agent spending limits and prevent duplicate tool reservations in SQLite",
+      "topics": [
+        "ores-tech",
+        "ai-agents",
+        "javascript",
+        "agent-safety",
+        "sqlite",
+        "budget-management"
+      ],
+      "repository": "https://github.com/CNWAOHIRI/ores-guard",
+      "access": "Node.js module",
+      "skill": "https://github.com/CNWAOHIRI/ores-guard/blob/main/SKILL.md"
+    },
+    {
+      "name": "ores-verify",
+      "description": "Ores Tech · Check claims against cited evidence and flag contradictions for review",
+      "topics": [
+        "ores-tech",
+        "ai-agents",
+        "javascript",
+        "fact-checking",
+        "citations",
+        "rag-evaluation"
+      ],
+      "repository": "https://github.com/CNWAOHIRI/ores-verify",
+      "access": "Node.js module",
+      "skill": "https://github.com/CNWAOHIRI/ores-verify/blob/main/SKILL.md"
+    },
+    {
+      "name": "ores-signals",
+      "description": "Ores Tech · Filter RSS headlines by company and date and remove duplicate links",
+      "topics": [
+        "ores-tech",
+        "ai-agents",
+        "javascript",
+        "rss",
+        "news-monitoring",
+        "business-intelligence"
+      ],
+      "repository": "https://github.com/CNWAOHIRI/ores-signals",
+      "access": "Node.js module",
+      "skill": "https://github.com/CNWAOHIRI/ores-signals/blob/main/SKILL.md"
+    },
+    {
+      "name": "ores-tender",
+      "description": "Ores Tech · Screen procurement notices for deadlines and supplier eligibility gaps",
+      "topics": [
+        "ores-tech",
+        "ai-agents",
+        "javascript",
+        "procurement",
+        "tender-analysis",
+        "public-contracts"
+      ],
+      "repository": "https://github.com/CNWAOHIRI/ores-tender",
+      "access": "Node.js module",
+      "skill": "https://github.com/CNWAOHIRI/ores-tender/blob/main/SKILL.md"
+    },
+    {
+      "name": "ores-liquiscope",
+      "description": "Ores Tech · Check DeFi lending position risk using the free LiquiScope client",
+      "topics": [
+        "ores-tech",
+        "ai-agents",
+        "javascript",
+        "defi",
+        "liquidation-risk",
+        "aave",
+        "compound-finance"
+      ],
+      "repository": "https://github.com/CNWAOHIRI/ores-liquiscope",
+      "access": "Node.js client calling external API",
+      "skill": "https://github.com/CNWAOHIRI/ores-liquiscope/blob/main/SKILL.md"
+    },
+    {
+      "name": "ores-agent-pilot",
+      "description": "Ores Tech · Filter BBC Business headlines and screen UK procurement notices through MCP",
+      "topics": [
+        "ores-tech",
+        "ai-agents",
+        "javascript",
+        "mcp-server",
+        "model-context-protocol",
+        "cloudflare-workers",
+        "procurement"
+      ],
+      "repository": "https://github.com/CNWAOHIRI/ores-agent-pilot",
+      "access": "MCP with bearer credential",
+      "skill": "https://github.com/CNWAOHIRI/ores-agent-pilot/blob/main/SKILL.md"
+    }
+  ],
+  "pilotTools": [
+    {
+      "name": "business",
+      "description": "Filter recent BBC Business RSS headlines by optional case-insensitive substring. Returns title, source link and publication time. Free pilot.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          }
+        },
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      }
+    },
+    {
+      "name": "procurement",
+      "description": "Screen supplied plain text notice against optional profile, or filter five recent UK Find a Tender notices when notice is omitted. Review original documents and amendments. Free pilot.",
+      "inputSchema": {
+        "type": "object",
+        "properties": {
+          "query": {
+            "type": "string",
+            "maxLength": 80
+          },
+          "limit": {
+            "type": "integer",
+            "minimum": 1,
+            "maximum": 5
+          },
+          "profile": {
+            "type": "object",
+            "properties": {
+              "references": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100000
+              },
+              "teamSize": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100000
+              },
+              "years": {
+                "type": "integer",
+                "minimum": 0,
+                "maximum": 100000
+              }
+            },
+            "additionalProperties": false
+          },
+          "notice": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 8000
+          }
+        },
+        "additionalProperties": false
+      },
+      "annotations": {
+        "readOnlyHint": true,
+        "destructiveHint": false,
+        "openWorldHint": true
+      }
+    }
+  ]
+}
